@@ -6,14 +6,10 @@ This repository holds the downloads and the source code for each release.
 
 ## Download
 
-Open the [latest release](../../releases/latest) and download the file for your computer. You do not need a GitHub account.
+- [**Mac**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.0-arm64.dmg) (Apple silicon, M1 or newer)
+- [**Windows**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.0-x64-setup.exe) (x64)
 
-| Computer | File |
-| --- | --- |
-| Mac with Apple silicon (M1 or newer) | `StudyOS-0.8.0-arm64.dmg` |
-| Windows (x64) | `StudyOS-0.8.0-x64-setup.exe` |
-
-The other files on the release page are for updates, apart from the source zip and the checksums. There is no version for Intel Macs.
+Each link starts the download, and you do not need a GitHub account. There is no version for Intel Macs.
 
 If you would rather have an AI coding agent do the setup, give it [setup/agent.md](setup/agent.md).
 
