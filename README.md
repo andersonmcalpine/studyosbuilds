@@ -6,8 +6,8 @@ This repository holds the downloads and the source code for each release.
 
 ## Download
 
-- [**Mac**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.2-arm64.dmg) (Apple silicon, M1 or newer)
-- [**Windows**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.2-x64-setup.exe) (x64)
+- [**Mac**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.3-arm64.dmg) (Apple silicon, M1 or newer)
+- [**Windows**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.3-x64-setup.exe) (x64)
 
 Each link starts the download, and you do not need a GitHub account. There is no version for Intel Macs.
 
