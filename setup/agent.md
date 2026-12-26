@@ -97,8 +97,8 @@ Explain each of these and wait. Do not click through them or automate them.
 - Mac prompt: if macOS asks whether to open an app downloaded from the internet, click Open.
 - Windows warning: if SmartScreen appears, click More info, then Run anyway. No administrator prompt should appear.
 - A file downloaded from the command line may not trigger the first warning. That is fine.
-- First run: choose This Computer, pick what they study and the session length, then click Open StudyOS. Coding questions stay off. If they turn them on later in Settings, under Learning, tell them that these run code on their computer without a sandbox.
-- AI account: in Settings, then AI Accounts, sign in with a subscription (ChatGPT, GitHub Copilot or Grok), use Claude Code, or add their own API key.
+- First run: pick what they study and the session length, then click Open StudyOS. Coding questions stay off. If they turn them on later in Settings, under Learning, tell them that these run code on their computer without a sandbox.
+- AI account: when StudyOS asks, sign in with a subscription (ChatGPT, GitHub Copilot or Grok), use Claude Code, or add their own API key. The app cannot be used until one is connected.
 - Microphone: allow it when the system asks, if they want dictation. The first use downloads a 190 MB speech model.
 
 ## 7. Finish

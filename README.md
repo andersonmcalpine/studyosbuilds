@@ -6,8 +6,8 @@ This repository holds the downloads and the source code for each release.
 
 ## Download
 
-- [**Mac**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.1-arm64.dmg) (Apple silicon, M1 or newer)
-- [**Windows**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.1-x64-setup.exe) (x64)
+- [**Mac**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.2-arm64.dmg) (Apple silicon, M1 or newer)
+- [**Windows**](https://github.com/andersonmcalpine/studyosbuilds/releases/latest/download/StudyOS-0.8.2-x64-setup.exe) (x64)
 
 Each link starts the download, and you do not need a GitHub account. There is no version for Intel Macs.
 
@@ -28,11 +28,9 @@ The installer is not signed, so Windows may warn you about it.
 
 ## First Run
 
-1. Choose This Computer to keep your courses and notes on your machine.
-2. Pick what you study and how long you like a session to be.
-3. Click Open StudyOS.
-4. Open Settings, then AI Accounts, and connect your own AI account. You can sign in with ChatGPT, GitHub Copilot or Grok, use Claude Code if you already have it, or paste an API key.
-5. Add your course files and check the plan it suggests.
+1. Pick what you study and how long you like a session to be, then click Open StudyOS.
+2. Connect your own AI account when StudyOS asks. You can sign in with ChatGPT, GitHub Copilot or Grok, use Claude Code if you already have it, or paste an API key. StudyOS cannot be used until one is connected.
+3. Add your course files and check the plan it suggests.
 
 StudyOS does not come with an AI account or key, so usage is billed by whichever service you connect.
 
